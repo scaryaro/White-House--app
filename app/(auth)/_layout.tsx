@@ -1,0 +1,7 @@
+import { Redirect, Stack } from 'expo-router';
+import { useAuth } from '@/store/auth';
+export default function AuthLayout() {
+  const user = useAuth((s) => s.user);
+  if (user) return <Redirect href="/(tabs)" />;
+  return <Stack screenOptions={{ headerShown: false }} />;
+}

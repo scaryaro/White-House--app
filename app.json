@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "White House",
+    "slug": "white-house",
+    "version": "1.0.0",
+    "scheme": "whitehouse",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.whitehouse.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera is used for video calls with the restaurant and profile photos.",
+        "NSMicrophoneUsageDescription": "Microphone is used for calls with the restaurant."
+      }
+    },
+    "android": {
+      "package": "com.whitehouse.app",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS",
+        "BLUETOOTH",
+        "BLUETOOTH_CONNECT",
+        "POST_NOTIFICATIONS"
+      ],
+      "usesCleartextTraffic": true
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#B9FF4A"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow White House to access your photos."
+        }
+      ],
+      "@config-plugins/react-native-webrtc",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#080D0F"
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
