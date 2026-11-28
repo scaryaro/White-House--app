@@ -50,6 +50,14 @@
         }
       ],
       "@config-plugins/react-native-webrtc",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "extraProguardRules": "-dontwarn org.webrtc.Dav1dDecoder$Natives"
+          }
+        }
+      ],
       "expo-font",
       "expo-image",
       [
